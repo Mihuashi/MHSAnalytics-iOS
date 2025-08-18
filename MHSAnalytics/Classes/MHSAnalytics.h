@@ -50,6 +50,10 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (void)updateUserType:(NSString *)userType;
 - (void)updateUserTypeWithType:(MHSAnalyticsUserType)userType;
+/**
+ 更新 上传限制条件
+ */
+- (void)updateFlushBulkSize:(NSInteger)flushBulkSize flushInterval:(NSInteger)flushInterval;
 @end
 
 

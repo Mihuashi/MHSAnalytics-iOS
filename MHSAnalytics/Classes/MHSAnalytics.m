@@ -209,6 +209,15 @@ static MHSAnalytics *sharedInstance = nil;
 {
     [[MHSAnalyticsDataContainer dataContainer] updateUserTypeWithType:userType];
 }
+- (void)updateFlushBulkSize:(NSInteger)flushBulkSize flushInterval:(NSInteger)flushInterval
+{
+    _flushBulkSize = flushBulkSize;
+    if (_flushInterval != flushInterval) {
+        _flushInterval = flushInterval;
+        [self stopFlushTimer];
+        [self startFlushTimer];
+    }
+}
 #pragma mark - 通知
 - (void)setupListeners {
     NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
