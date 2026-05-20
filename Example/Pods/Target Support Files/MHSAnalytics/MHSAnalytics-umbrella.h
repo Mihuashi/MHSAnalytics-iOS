@@ -18,6 +18,7 @@
 #import "MHSURLRequestSerialization.h"
 #import "NSDate+MHSExtension.h"
 #import "NSObject+MHSJson.h"
+#import "NSString+MHSDeviceInfo.h"
 
 FOUNDATION_EXPORT double MHSAnalyticsVersionNumber;
 FOUNDATION_EXPORT const unsigned char MHSAnalyticsVersionString[];

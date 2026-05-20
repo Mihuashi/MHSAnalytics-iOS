@@ -1,9 +1,9 @@
 {
   "name": "MHSAnalytics",
-  "version": "0.1.2",
-  "summary": "A short description of MHSAnalytics.",
+  "version": "1.0.4",
+  "summary": "this is a analytics for MiHuaShi recommend",
   "description": "TODO: Add long description of the pod here.",
-  "homepage": "https://github.com/Visual/MHSAnalytics",
+  "homepage": "https://github.com/Mihuashi/MHSAnalytics-iOS",
   "license": {
     "type": "MIT",
     "file": "LICENSE"
@@ -12,11 +12,11 @@
     "Visual": "980495917@qq.com"
   },
   "source": {
-    "git": "git@github.com:Mihuashi/MHSAnalytics-iOS.git",
-    "tag": "0.1.2"
+    "git": "https://github.com/Mihuashi/MHSAnalytics-iOS.git",
+    "tag": "1.0.4"
   },
   "platforms": {
-    "ios": "10.0"
+    "ios": "13.0"
   },
   "source_files": "MHSAnalytics/Classes/**/*"
 }

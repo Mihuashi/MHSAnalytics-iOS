@@ -1,5 +1,5 @@
 PODS:
-  - MHSAnalytics (0.1.2)
+  - MHSAnalytics (1.0.4)
 
 DEPENDENCIES:
   - MHSAnalytics (from `../`)
@@ -9,8 +9,8 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  MHSAnalytics: b5e28c9f0b35285ecaf5983782d55f468bbfd921
+  MHSAnalytics: 08a445151d704a31f9c1ef1e01bf432f0afc16a9
 
-PODFILE CHECKSUM: aab9beb6bd9e2451ade26e694d79836d5a4487a8
+PODFILE CHECKSUM: 131e905e199632e87019e17fbae06f3d67b7b211
 
-COCOAPODS: 1.11.3
+COCOAPODS: 1.16.2

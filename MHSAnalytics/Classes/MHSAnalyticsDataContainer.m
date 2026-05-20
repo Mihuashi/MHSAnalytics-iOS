@@ -8,6 +8,7 @@
 #import "MHSAnalyticsDataContainer.h"
 #import "NSDate+MHSExtension.h"
 #import "NSString+MHSDeviceInfo.h"
+#import <UIKit/UIKit.h>
 @interface MHSAnalyticsDataContainer()
 @property (nonatomic, strong, readwrite) NSMutableDictionary<NSString *,id> *baseProperties;
 
@@ -40,14 +41,15 @@
 
 - (void)cacheContextData
 {
+    BOOL isIPad = [MHSAnalyticsDataContainer isIPad];
     self.contextProperties = [NSMutableDictionary dictionary];
     self.contextProperties[@"ip"] = [NSString ftsp_getDeviceIPAdress];
     self.contextProperties[@"os"] = @"iOS";
     self.contextProperties[@"osVersion"] = UIDevice.currentDevice.systemVersion;
-    self.contextProperties[@"manufacturer"] = @"iPhone";
-    self.contextProperties[@"dimensionDictModel"] = @"iPhone";
+    self.contextProperties[@"manufacturer"] = isIPad ? @"iPad" : @"iPhone";
+    self.contextProperties[@"dimensionDictModel"] = isIPad ? @"iPad" : @"iPhone";
     self.contextProperties[@"appVersion"] = NSBundle.mainBundle.infoDictionary[@"CFBundleShortVersionString"];
-    self.contextProperties[@"platformType"] = @"app";
+    self.contextProperties[@"platformType"] = isIPad ? @"iPad" : @"app";
 }
 
 - (void)cacheContainerData
@@ -92,4 +94,12 @@
     }
 }
     
+static NSInteger isIPad = -1;
++ (BOOL)isIPad {
+    if (isIPad < 0) {
+        // [[[UIDevice currentDevice] model] isEqualToString:@"iPad"] 无法判断模拟器 iPad，所以改为以下方式
+        isIPad = UIDevice.currentDevice.userInterfaceIdiom == UIUserInterfaceIdiomPad ? 1 : 0;
+    }
+    return isIPad > 0;
+}
 @end

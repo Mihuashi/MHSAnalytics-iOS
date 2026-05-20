@@ -7,166 +7,133 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0961AD78A1B9BDF76036B99D13D254D9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
-		0A6CD68656793E6E8E5432E8A0EBE9D7 /* MHSURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = B6FD60F69A34C70F518CB7862A64FC44 /* MHSURLRequestSerialization.m */; };
-		1A5ED4DB1E7C6536328F93902E4AD351 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
-		21889F5BF998BE40F5B9BA3E69413406 /* Pods-MHSAnalytics_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AA6E684CE5E6DC276F60B3FC2C7F3A63 /* Pods-MHSAnalytics_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		36305BB9713885909FB4AB0CAA356B7F /* MHSAnalyticsDataContainer.h in Headers */ = {isa = PBXBuildFile; fileRef = B9A2701BF3BA28AC99B124918B588C2A /* MHSAnalyticsDataContainer.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		3B1490F09DD3E036F3DD22C36F3E07C6 /* MHSAnalyticsNetwork.h in Headers */ = {isa = PBXBuildFile; fileRef = 23CD760C059E54FD895E5EDB3D033307 /* MHSAnalyticsNetwork.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		526A1049A5B43CCB0846B130871CD7A6 /* MHSAnalyticsConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = F3F5079E7340499D1E00DCCB9C75ECB2 /* MHSAnalyticsConfig.m */; };
-		60E277B8B3D30A0CF0B9B6BD507898D4 /* NSDate+MHSExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = F3B3AD9D3A9455C38330EBBCA9C2DB92 /* NSDate+MHSExtension.m */; };
-		663E4241D9ACFBB590430EF502B6C8BD /* MHSAnalytics-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 6FED40CCEF4D4221A82AE734F9B22CA9 /* MHSAnalytics-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		69571E80617404FADCCCB6E2396D96DA /* Pods-MHSAnalytics_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DF9B2C2E3A8BF29B1B82EF514FEEE97D /* Pods-MHSAnalytics_Example-dummy.m */; };
-		75126B61EB8389BFB331C1E62EB51DC8 /* MHSAnalyticsDataContainer.m in Sources */ = {isa = PBXBuildFile; fileRef = DEF413C39CC8FFA2AFB18C0967431100 /* MHSAnalyticsDataContainer.m */; };
-		837AA561CCC884E49692AD0F46A8C795 /* Pods-MHSAnalytics_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9639DDE6E596C50E5A1B37623DE37CB1 /* Pods-MHSAnalytics_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		86ED16117E3A99A148C36131DD9CE62C /* NSObject+MHSJson.m in Sources */ = {isa = PBXBuildFile; fileRef = AD5F8952CF9564474F659DE0A0E3F16F /* NSObject+MHSJson.m */; };
-		885FCBED6DE266985A38DB4DD27CD84A /* MHSAnalyticsDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = 8711F7AC014CA588E9BE338E4A6F0618 /* MHSAnalyticsDatabase.m */; };
-		8AC4B5463E936E69DD62C7E687B6DD22 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
-		9B7E9CDAB7FBA0FD0B583474BBCF6659 /* MHSAnalytics.m in Sources */ = {isa = PBXBuildFile; fileRef = CB63C9B49045170628D963A00779E42C /* MHSAnalytics.m */; };
-		A0186D7DD6D19DF597DF93BB5C16E8BA /* MHSAnalytics.h in Headers */ = {isa = PBXBuildFile; fileRef = 8B06C30454385364A57ED81F68DB5F2E /* MHSAnalytics.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		A8CE428299BD6045AEB199CA3F419639 /* MHSAnalyticsConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = EE0C3913F65B0786319C1F4A4A7D79B7 /* MHSAnalyticsConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		AA4411372B918744008CB36A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA4411362B918744008CB36A /* PrivacyInfo.xcprivacy */; };
-		AA4411382B918744008CB36A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA4411362B918744008CB36A /* PrivacyInfo.xcprivacy */; };
-		AA4411392B918744008CB36A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA4411362B918744008CB36A /* PrivacyInfo.xcprivacy */; };
-		AAC87B2A287FE84F00D61805 /* NSString+MHSDeviceInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = AAC87B28287FE84F00D61805 /* NSString+MHSDeviceInfo.h */; };
-		AAC87B2B287FE84F00D61805 /* NSString+MHSDeviceInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = AAC87B29287FE84F00D61805 /* NSString+MHSDeviceInfo.m */; };
-		B79D867EF6301BE4688851A3B4BC1A9F /* NSObject+MHSJson.h in Headers */ = {isa = PBXBuildFile; fileRef = 395FAFEA310946668F4DE4C2E0AAD90F /* NSObject+MHSJson.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		BE58C88A31EFFC3B18BDD9C503ABAC28 /* MHSAnalytics-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 447B94B8CF1D7E6F7A0C311A3DF5A8EA /* MHSAnalytics-dummy.m */; };
-		C6276D050E7F4CE8D99D5589C5060863 /* MHSAnalyticsNetwork.m in Sources */ = {isa = PBXBuildFile; fileRef = 250AF671A06533C19D3FCF5C258C3DC0 /* MHSAnalyticsNetwork.m */; };
-		E2FF791961772C5ABD936CA823B95135 /* MHSAnalyticsDatabase.h in Headers */ = {isa = PBXBuildFile; fileRef = DE961DACD3DC1CE66885122AB47C81FE /* MHSAnalyticsDatabase.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		E59CF996A5FF6914CF92B38CFD75108A /* Pods-MHSAnalytics_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DA8F20DC6E5586D5C6E376F6CAF7141D /* Pods-MHSAnalytics_Tests-dummy.m */; };
-		ED5EA477853D5D5E0CC33B69EBAC071C /* MHSURLRequestSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 96E14F7E5D529A9FE969E93570091E38 /* MHSURLRequestSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		FA98EE46A01FBD1AED0F5B334FC153D6 /* NSDate+MHSExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = E4B1530691E418692D0ADBCE017F1214 /* NSDate+MHSExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0743003D29A01CF44AE9C8276502E2A3 /* NSDate+MHSExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EDBE32617E357F94E54932711CA61AB /* NSDate+MHSExtension.m */; };
+		0B1B878963527C71F8B2B3107A28E5DD /* NSDate+MHSExtension.h in Headers */ = {isa = PBXBuildFile; fileRef = 76A5603D0EAEAAD0ABC89E08EF5B88CA /* NSDate+MHSExtension.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0D95501D67DB76C79E690ABF89C2E20B /* Pods-MHSAnalytics_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9639DDE6E596C50E5A1B37623DE37CB1 /* Pods-MHSAnalytics_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		13276F35E63B47570A39C1922EC7513F /* MHSAnalytics.m in Sources */ = {isa = PBXBuildFile; fileRef = 21C0E909D72FDAE4F486A1FAFA8DBA2C /* MHSAnalytics.m */; };
+		19A9597AED8404BC31E8AFBACCEA6DA4 /* MHSAnalytics-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 87824592D2C664C37B9836088342A315 /* MHSAnalytics-dummy.m */; };
+		1D97B649C233D0D9745D4E6326564A87 /* NSObject+MHSJson.m in Sources */ = {isa = PBXBuildFile; fileRef = 126C8BCF8034F57D1322DF66C9B49457 /* NSObject+MHSJson.m */; };
+		2084CF33B5A36CED300883E75C279C6A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		2093852345ABCFB979F0EB2E89D89A06 /* MHSAnalyticsConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = FE953DDC4631B672AD1B837FD5CB804E /* MHSAnalyticsConfig.m */; };
+		45F93462F8D5176C98B05A011D3EE57C /* MHSAnalyticsDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = 48A7F77FA5E5D094CC4C65DDB1245443 /* MHSAnalyticsDatabase.m */; };
+		49441F9A71CFD7C76F4BCB9FF4F97F85 /* MHSURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = 7B809AC06C2F81A6C7A0CE2A04070D31 /* MHSURLRequestSerialization.m */; };
+		604F7289E3AD0B067A5DF4DAB56C4750 /* MHSAnalyticsNetwork.m in Sources */ = {isa = PBXBuildFile; fileRef = 7DE6FE97AD1D61A29AAC16332F033DC6 /* MHSAnalyticsNetwork.m */; };
+		7BFF2B40AC635C1772D4102FFC1386A3 /* NSString+MHSDeviceInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 26537B5557A7DDC71CDC6AA7BB3A1209 /* NSString+MHSDeviceInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7E7F4D7E9F241D9F00A6208D375F613C /* Pods-MHSAnalytics_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DF9B2C2E3A8BF29B1B82EF514FEEE97D /* Pods-MHSAnalytics_Example-dummy.m */; };
+		816345700C55F18021728AD2797F0228 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		9F69F3F22DF5313D68F2E85F36110A54 /* MHSAnalyticsConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9D0AAA2F0FEDE0294DFB768D0FDE73E4 /* MHSAnalyticsConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A0AB6FB6F90FB9B978F8F92A11B7C890 /* Pods-MHSAnalytics_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AA6E684CE5E6DC276F60B3FC2C7F3A63 /* Pods-MHSAnalytics_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A8295CB9769E8563071FD93343324AF4 /* MHSAnalyticsNetwork.h in Headers */ = {isa = PBXBuildFile; fileRef = 1974D5771B5DF9958C7926C86B48BD6A /* MHSAnalyticsNetwork.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C04A15A4F31470327347D7F2FF73DD1A /* NSObject+MHSJson.h in Headers */ = {isa = PBXBuildFile; fileRef = DDB87400360688C5AED98DC59822978E /* NSObject+MHSJson.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D7EB81D8162CC5C7265477A78CC876C9 /* MHSAnalyticsDataContainer.h in Headers */ = {isa = PBXBuildFile; fileRef = 12D7FF917298E2F2F64E00D20726A0A6 /* MHSAnalyticsDataContainer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DA068450418D202FF8E3FD02CD3886B8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		DAD32A64AA5BA5F34EF79A8157D33418 /* MHSAnalyticsDatabase.h in Headers */ = {isa = PBXBuildFile; fileRef = 36E9A7FB13C77642065D0EC527C58277 /* MHSAnalyticsDatabase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E769E8D2F94A30279A14442E17E460BE /* MHSAnalytics-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 068CFD95547BBA13EDFF9E1E5968AABC /* MHSAnalytics-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E8DADF4D8712CDC7EFE7254B7DDE7799 /* MHSAnalyticsDataContainer.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F2690DB857B008A2803C12D8051853A /* MHSAnalyticsDataContainer.m */; };
+		F051A8206CF4E2326428C96CC9E540BF /* NSString+MHSDeviceInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EC2EE05ADCE3C8FE4E145D741197EE6 /* NSString+MHSDeviceInfo.m */; };
+		F49AEC631C8D3FF95D4025E2746D88CD /* MHSURLRequestSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 93918F554B75EC43E3DD4BE8344AF7BF /* MHSURLRequestSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FAE38A4439635250D4862F40793DC08C /* MHSAnalytics.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E6634C4AAF83E3825EFCAF2542B5354 /* MHSAnalytics.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FD5D883C7882110E75FE610F6640BB2A /* Pods-MHSAnalytics_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DA8F20DC6E5586D5C6E376F6CAF7141D /* Pods-MHSAnalytics_Tests-dummy.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		2EBF80461DC98178986E4F68077ACA0E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = E223103B753EC5049D9867C83A3EC7C1;
-			remoteInfo = MHSAnalytics;
-		};
-		7E000D3AE495D45F10BFA44B107FDC35 /* PBXContainerItemProxy */ = {
+		BDD1F36496DC17EE5ABB67AC04BEAD7E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 633BB9BF273C7369F0AB17634CC591F0;
 			remoteInfo = "Pods-MHSAnalytics_Example";
 		};
+		C7A8552C11A87F32EF02CF923AAE4C5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E223103B753EC5049D9867C83A3EC7C1;
+			remoteInfo = MHSAnalytics;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		04D77ABCA601CD567443C0B978391551 /* Pods-MHSAnalytics_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MHSAnalytics_Tests-Info.plist"; sourceTree = "<group>"; };
+		068CFD95547BBA13EDFF9E1E5968AABC /* MHSAnalytics-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MHSAnalytics-umbrella.h"; sourceTree = "<group>"; };
 		0AF427AD36590FF48AD6BF5513D8F904 /* MHSAnalytics */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MHSAnalytics; path = MHSAnalytics.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		0B0250A0C971C6400CCADB7165F513F9 /* MHSAnalytics-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MHSAnalytics-prefix.pch"; sourceTree = "<group>"; };
+		0E6634C4AAF83E3825EFCAF2542B5354 /* MHSAnalytics.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalytics.h; path = MHSAnalytics/Classes/MHSAnalytics.h; sourceTree = "<group>"; };
+		0F2690DB857B008A2803C12D8051853A /* MHSAnalyticsDataContainer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsDataContainer.m; path = MHSAnalytics/Classes/MHSAnalyticsDataContainer.m; sourceTree = "<group>"; };
 		10EA0707A9A3DAF4CA3148911EB35C04 /* Pods-MHSAnalytics_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MHSAnalytics_Tests.modulemap"; sourceTree = "<group>"; };
+		126C8BCF8034F57D1322DF66C9B49457 /* NSObject+MHSJson.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MHSJson.m"; path = "MHSAnalytics/Classes/NSObject+MHSJson.m"; sourceTree = "<group>"; };
+		12D7FF917298E2F2F64E00D20726A0A6 /* MHSAnalyticsDataContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsDataContainer.h; path = MHSAnalytics/Classes/MHSAnalyticsDataContainer.h; sourceTree = "<group>"; };
 		164281027C7BE78CE0191557E48CF177 /* Pods-MHSAnalytics_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MHSAnalytics_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		1888654536D66F8E295696F449A8C725 /* MHSAnalytics-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MHSAnalytics-Info.plist"; sourceTree = "<group>"; };
-		23CD760C059E54FD895E5EDB3D033307 /* MHSAnalyticsNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsNetwork.h; path = MHSAnalytics/Classes/MHSAnalyticsNetwork.h; sourceTree = "<group>"; };
-		248C2ED7F505F89A0142A25AF51C3627 /* MHSAnalytics.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MHSAnalytics.debug.xcconfig; sourceTree = "<group>"; };
-		250AF671A06533C19D3FCF5C258C3DC0 /* MHSAnalyticsNetwork.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsNetwork.m; path = MHSAnalytics/Classes/MHSAnalyticsNetwork.m; sourceTree = "<group>"; };
+		1974D5771B5DF9958C7926C86B48BD6A /* MHSAnalyticsNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsNetwork.h; path = MHSAnalytics/Classes/MHSAnalyticsNetwork.h; sourceTree = "<group>"; };
+		1EDC919DD993D27A79DA48DAF8B67CFA /* MHSAnalytics.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MHSAnalytics.modulemap; sourceTree = "<group>"; };
+		21C0E909D72FDAE4F486A1FAFA8DBA2C /* MHSAnalytics.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalytics.m; path = MHSAnalytics/Classes/MHSAnalytics.m; sourceTree = "<group>"; };
+		26537B5557A7DDC71CDC6AA7BB3A1209 /* NSString+MHSDeviceInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSString+MHSDeviceInfo.h"; path = "MHSAnalytics/Classes/NSString+MHSDeviceInfo.h"; sourceTree = "<group>"; };
 		27F5A0051B6A4CBFA982E2316D2101E4 /* Pods-MHSAnalytics_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MHSAnalytics_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		2B94958A7C261F996F40737A77C13414 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
-		3625573E8DC92EC97F51D6460A90CD53 /* MHSAnalytics.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MHSAnalytics.release.xcconfig; sourceTree = "<group>"; };
-		395FAFEA310946668F4DE4C2E0AAD90F /* NSObject+MHSJson.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+MHSJson.h"; path = "MHSAnalytics/Classes/NSObject+MHSJson.h"; sourceTree = "<group>"; };
+		36E9A7FB13C77642065D0EC527C58277 /* MHSAnalyticsDatabase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsDatabase.h; path = MHSAnalytics/Classes/MHSAnalyticsDatabase.h; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		3B2AC6D31FD50B5087D53ECBAEC0CC6B /* Pods-MHSAnalytics_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MHSAnalytics_Example-acknowledgements.plist"; sourceTree = "<group>"; };
-		447B94B8CF1D7E6F7A0C311A3DF5A8EA /* MHSAnalytics-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MHSAnalytics-dummy.m"; sourceTree = "<group>"; };
-		6FED40CCEF4D4221A82AE734F9B22CA9 /* MHSAnalytics-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MHSAnalytics-umbrella.h"; sourceTree = "<group>"; };
+		3EDBE32617E357F94E54932711CA61AB /* NSDate+MHSExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDate+MHSExtension.m"; path = "MHSAnalytics/Classes/NSDate+MHSExtension.m"; sourceTree = "<group>"; };
+		4847CD7FAC511E59C9309B200FB212D9 /* MHSAnalytics.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MHSAnalytics.debug.xcconfig; sourceTree = "<group>"; };
+		48A7F77FA5E5D094CC4C65DDB1245443 /* MHSAnalyticsDatabase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsDatabase.m; path = MHSAnalytics/Classes/MHSAnalyticsDatabase.m; sourceTree = "<group>"; };
+		55018EA897E47C73AF8BDB81DAD1B04F /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		669BAB79FDA2FE02E5B226CE8721EAA0 /* MHSAnalytics-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MHSAnalytics-Info.plist"; sourceTree = "<group>"; };
+		6EC2EE05ADCE3C8FE4E145D741197EE6 /* NSString+MHSDeviceInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSString+MHSDeviceInfo.m"; path = "MHSAnalytics/Classes/NSString+MHSDeviceInfo.m"; sourceTree = "<group>"; };
 		705F14601383A7FA65E48FBFA33102A5 /* Pods-MHSAnalytics_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MHSAnalytics_Example.modulemap"; sourceTree = "<group>"; };
-		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		8711F7AC014CA588E9BE338E4A6F0618 /* MHSAnalyticsDatabase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsDatabase.m; path = MHSAnalytics/Classes/MHSAnalyticsDatabase.m; sourceTree = "<group>"; };
-		8B06C30454385364A57ED81F68DB5F2E /* MHSAnalytics.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalytics.h; path = MHSAnalytics/Classes/MHSAnalytics.h; sourceTree = "<group>"; };
+		76A5603D0EAEAAD0ABC89E08EF5B88CA /* NSDate+MHSExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDate+MHSExtension.h"; path = "MHSAnalytics/Classes/NSDate+MHSExtension.h"; sourceTree = "<group>"; };
+		7B0AB441AC5CABC099DA65B14BFD3FBD /* MHSAnalytics-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MHSAnalytics-prefix.pch"; sourceTree = "<group>"; };
+		7B809AC06C2F81A6C7A0CE2A04070D31 /* MHSURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSURLRequestSerialization.m; path = MHSAnalytics/Classes/MHSURLRequestSerialization.m; sourceTree = "<group>"; };
+		7DE6FE97AD1D61A29AAC16332F033DC6 /* MHSAnalyticsNetwork.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsNetwork.m; path = MHSAnalytics/Classes/MHSAnalyticsNetwork.m; sourceTree = "<group>"; };
+		87824592D2C664C37B9836088342A315 /* MHSAnalytics-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MHSAnalytics-dummy.m"; sourceTree = "<group>"; };
 		8B0D93905E1D7D053BE959690F6DC2CA /* Pods-MHSAnalytics_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MHSAnalytics_Example.release.xcconfig"; sourceTree = "<group>"; };
 		8FE837B9A77E974997D121E98550FD05 /* Pods-MHSAnalytics_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-MHSAnalytics_Tests"; path = Pods_MHSAnalytics_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		93918F554B75EC43E3DD4BE8344AF7BF /* MHSURLRequestSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSURLRequestSerialization.h; path = MHSAnalytics/Classes/MHSURLRequestSerialization.h; sourceTree = "<group>"; };
 		9639DDE6E596C50E5A1B37623DE37CB1 /* Pods-MHSAnalytics_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-MHSAnalytics_Tests-umbrella.h"; sourceTree = "<group>"; };
-		96E14F7E5D529A9FE969E93570091E38 /* MHSURLRequestSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSURLRequestSerialization.h; path = MHSAnalytics/Classes/MHSURLRequestSerialization.h; sourceTree = "<group>"; };
 		9714A102C6DE333E33CA2E605B246F86 /* Pods-MHSAnalytics_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MHSAnalytics_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		AA4411362B918744008CB36A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		9D0AAA2F0FEDE0294DFB768D0FDE73E4 /* MHSAnalyticsConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsConfig.h; path = MHSAnalytics/Classes/MHSAnalyticsConfig.h; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9FA823D709A84D9F1300E0282BC12329 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		AA6E684CE5E6DC276F60B3FC2C7F3A63 /* Pods-MHSAnalytics_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-MHSAnalytics_Example-umbrella.h"; sourceTree = "<group>"; };
-		AAC87B28287FE84F00D61805 /* NSString+MHSDeviceInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "NSString+MHSDeviceInfo.h"; path = "MHSAnalytics/Classes/NSString+MHSDeviceInfo.h"; sourceTree = "<group>"; };
-		AAC87B29287FE84F00D61805 /* NSString+MHSDeviceInfo.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSString+MHSDeviceInfo.m"; path = "MHSAnalytics/Classes/NSString+MHSDeviceInfo.m"; sourceTree = "<group>"; };
-		AD5F8952CF9564474F659DE0A0E3F16F /* NSObject+MHSJson.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+MHSJson.m"; path = "MHSAnalytics/Classes/NSObject+MHSJson.m"; sourceTree = "<group>"; };
-		B6FD60F69A34C70F518CB7862A64FC44 /* MHSURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSURLRequestSerialization.m; path = MHSAnalytics/Classes/MHSURLRequestSerialization.m; sourceTree = "<group>"; };
-		B9A2701BF3BA28AC99B124918B588C2A /* MHSAnalyticsDataContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsDataContainer.h; path = MHSAnalytics/Classes/MHSAnalyticsDataContainer.h; sourceTree = "<group>"; };
-		C563D3C311C81D27E8A3D8111C24F89E /* MHSAnalytics.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MHSAnalytics.modulemap; sourceTree = "<group>"; };
-		CB63C9B49045170628D963A00779E42C /* MHSAnalytics.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalytics.m; path = MHSAnalytics/Classes/MHSAnalytics.m; sourceTree = "<group>"; };
+		B73812F3C703EA67E4EE63344F0FEDC6 /* MHSAnalytics.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = MHSAnalytics.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		DA8F20DC6E5586D5C6E376F6CAF7141D /* Pods-MHSAnalytics_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MHSAnalytics_Tests-dummy.m"; sourceTree = "<group>"; };
-		DE961DACD3DC1CE66885122AB47C81FE /* MHSAnalyticsDatabase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsDatabase.h; path = MHSAnalytics/Classes/MHSAnalyticsDatabase.h; sourceTree = "<group>"; };
-		DEF413C39CC8FFA2AFB18C0967431100 /* MHSAnalyticsDataContainer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsDataContainer.m; path = MHSAnalytics/Classes/MHSAnalyticsDataContainer.m; sourceTree = "<group>"; };
+		DDB87400360688C5AED98DC59822978E /* NSObject+MHSJson.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+MHSJson.h"; path = "MHSAnalytics/Classes/NSObject+MHSJson.h"; sourceTree = "<group>"; };
 		DF9B2C2E3A8BF29B1B82EF514FEEE97D /* Pods-MHSAnalytics_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MHSAnalytics_Example-dummy.m"; sourceTree = "<group>"; };
 		E2B324342596C63B97798834E1AA2B95 /* Pods-MHSAnalytics_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MHSAnalytics_Example-Info.plist"; sourceTree = "<group>"; };
-		E4B1530691E418692D0ADBCE017F1214 /* NSDate+MHSExtension.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSDate+MHSExtension.h"; path = "MHSAnalytics/Classes/NSDate+MHSExtension.h"; sourceTree = "<group>"; };
+		E3380141C011A3329F2CF4AF2BB90418 /* MHSAnalytics.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MHSAnalytics.release.xcconfig; sourceTree = "<group>"; };
 		E7B03BFD8DA6EC341D97B8DE5DE3F2E5 /* Pods-MHSAnalytics_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-MHSAnalytics_Example"; path = Pods_MHSAnalytics_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		E810C6BA3AA1ECFD543E07F3B1F0067C /* Pods-MHSAnalytics_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MHSAnalytics_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		EE0C3913F65B0786319C1F4A4A7D79B7 /* MHSAnalyticsConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MHSAnalyticsConfig.h; path = MHSAnalytics/Classes/MHSAnalyticsConfig.h; sourceTree = "<group>"; };
 		EFCD11E6C3DD938C57BE5582C5AA9EA2 /* Pods-MHSAnalytics_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MHSAnalytics_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		F0FA65ADEBA8742F542D69208F859ECD /* Pods-MHSAnalytics_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MHSAnalytics_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		F24CDC9D92DB16980258A523C8D2D0F5 /* MHSAnalytics.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = MHSAnalytics.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		F3B3AD9D3A9455C38330EBBCA9C2DB92 /* NSDate+MHSExtension.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSDate+MHSExtension.m"; path = "MHSAnalytics/Classes/NSDate+MHSExtension.m"; sourceTree = "<group>"; };
-		F3F5079E7340499D1E00DCCB9C75ECB2 /* MHSAnalyticsConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsConfig.m; path = MHSAnalytics/Classes/MHSAnalyticsConfig.m; sourceTree = "<group>"; };
-		FC8171BF52089C066EB845E50C365D38 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		FCC04D9D9FEA4E97834313A30D8B3C63 /* Pods-MHSAnalytics_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-MHSAnalytics_Example-frameworks.sh"; sourceTree = "<group>"; };
+		FE953DDC4631B672AD1B837FD5CB804E /* MHSAnalyticsConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MHSAnalyticsConfig.m; path = MHSAnalytics/Classes/MHSAnalyticsConfig.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		18B17E348C2190EB7C84F1F68E0E987C /* Frameworks */ = {
+		179117D09BB8064A6242144EC131D287 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0961AD78A1B9BDF76036B99D13D254D9 /* Foundation.framework in Frameworks */,
+				DA068450418D202FF8E3FD02CD3886B8 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		6A3BACC4F4367BB79AC95DA995E52F23 /* Frameworks */ = {
+		5C7FA6265CEDED55BFC28D9A0C166241 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1A5ED4DB1E7C6536328F93902E4AD351 /* Foundation.framework in Frameworks */,
+				816345700C55F18021728AD2797F0228 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A3DD369F46B605EC938EBE6449AD14B8 /* Frameworks */ = {
+		FE98D714C607CCDAB8632F966D6E5FEE /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8AC4B5463E936E69DD62C7E687B6DD22 /* Foundation.framework in Frameworks */,
+				2084CF33B5A36CED300883E75C279C6A /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		25C847D54A10D85643C37C68740E51E6 /* MHSAnalytics */ = {
-			isa = PBXGroup;
-			children = (
-				8B06C30454385364A57ED81F68DB5F2E /* MHSAnalytics.h */,
-				CB63C9B49045170628D963A00779E42C /* MHSAnalytics.m */,
-				EE0C3913F65B0786319C1F4A4A7D79B7 /* MHSAnalyticsConfig.h */,
-				F3F5079E7340499D1E00DCCB9C75ECB2 /* MHSAnalyticsConfig.m */,
-				DE961DACD3DC1CE66885122AB47C81FE /* MHSAnalyticsDatabase.h */,
-				8711F7AC014CA588E9BE338E4A6F0618 /* MHSAnalyticsDatabase.m */,
-				B9A2701BF3BA28AC99B124918B588C2A /* MHSAnalyticsDataContainer.h */,
-				DEF413C39CC8FFA2AFB18C0967431100 /* MHSAnalyticsDataContainer.m */,
-				23CD760C059E54FD895E5EDB3D033307 /* MHSAnalyticsNetwork.h */,
-				250AF671A06533C19D3FCF5C258C3DC0 /* MHSAnalyticsNetwork.m */,
-				96E14F7E5D529A9FE969E93570091E38 /* MHSURLRequestSerialization.h */,
-				B6FD60F69A34C70F518CB7862A64FC44 /* MHSURLRequestSerialization.m */,
-				E4B1530691E418692D0ADBCE017F1214 /* NSDate+MHSExtension.h */,
-				F3B3AD9D3A9455C38330EBBCA9C2DB92 /* NSDate+MHSExtension.m */,
-				395FAFEA310946668F4DE4C2E0AAD90F /* NSObject+MHSJson.h */,
-				AD5F8952CF9564474F659DE0A0E3F16F /* NSObject+MHSJson.m */,
-				AAC87B28287FE84F00D61805 /* NSString+MHSDeviceInfo.h */,
-				AAC87B29287FE84F00D61805 /* NSString+MHSDeviceInfo.m */,
-				AC5C53D2CB851FA5E900705F8ED402AF /* Pod */,
-				BD17681761B3B2FDFE0980443DB30FB6 /* Support Files */,
-				AA4411362B918744008CB36A /* PrivacyInfo.xcprivacy */,
-			);
-			name = MHSAnalytics;
-			path = ../..;
-			sourceTree = "<group>";
-		};
 		36A3E6BFA1F5A08D21EDB3767334D5DC /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -177,12 +144,32 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+		44A86B2582CA21B4C2E73E8B3DA54615 /* MHSAnalytics */ = {
 			isa = PBXGroup;
 			children = (
-				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+				0E6634C4AAF83E3825EFCAF2542B5354 /* MHSAnalytics.h */,
+				21C0E909D72FDAE4F486A1FAFA8DBA2C /* MHSAnalytics.m */,
+				9D0AAA2F0FEDE0294DFB768D0FDE73E4 /* MHSAnalyticsConfig.h */,
+				FE953DDC4631B672AD1B837FD5CB804E /* MHSAnalyticsConfig.m */,
+				36E9A7FB13C77642065D0EC527C58277 /* MHSAnalyticsDatabase.h */,
+				48A7F77FA5E5D094CC4C65DDB1245443 /* MHSAnalyticsDatabase.m */,
+				12D7FF917298E2F2F64E00D20726A0A6 /* MHSAnalyticsDataContainer.h */,
+				0F2690DB857B008A2803C12D8051853A /* MHSAnalyticsDataContainer.m */,
+				1974D5771B5DF9958C7926C86B48BD6A /* MHSAnalyticsNetwork.h */,
+				7DE6FE97AD1D61A29AAC16332F033DC6 /* MHSAnalyticsNetwork.m */,
+				93918F554B75EC43E3DD4BE8344AF7BF /* MHSURLRequestSerialization.h */,
+				7B809AC06C2F81A6C7A0CE2A04070D31 /* MHSURLRequestSerialization.m */,
+				76A5603D0EAEAAD0ABC89E08EF5B88CA /* NSDate+MHSExtension.h */,
+				3EDBE32617E357F94E54932711CA61AB /* NSDate+MHSExtension.m */,
+				DDB87400360688C5AED98DC59822978E /* NSObject+MHSJson.h */,
+				126C8BCF8034F57D1322DF66C9B49457 /* NSObject+MHSJson.m */,
+				26537B5557A7DDC71CDC6AA7BB3A1209 /* NSString+MHSDeviceInfo.h */,
+				6EC2EE05ADCE3C8FE4E145D741197EE6 /* NSString+MHSDeviceInfo.m */,
+				D1D159175C9253A37D5A700E18E97FB7 /* Pod */,
+				C249A38A19EAAAB83967EF85DFB759E4 /* Support Files */,
 			);
-			name = iOS;
+			name = MHSAnalytics;
+			path = ../..;
 			sourceTree = "<group>";
 		};
 		6E93B36A8985DC7E8F04E10DD6412CAB /* Pods-MHSAnalytics_Tests */ = {
@@ -201,6 +188,14 @@
 			path = "Target Support Files/Pods-MHSAnalytics_Tests";
 			sourceTree = "<group>";
 		};
+		7EE378FEF89A948C8A2BA2C6BEB73204 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				44A86B2582CA21B4C2E73E8B3DA54615 /* MHSAnalytics */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
 		82E222C09EE8589E915C3FB725606FF9 /* Targets Support Files */ = {
 			isa = PBXGroup;
 			children = (
@@ -208,16 +203,6 @@
 				6E93B36A8985DC7E8F04E10DD6412CAB /* Pods-MHSAnalytics_Tests */,
 			);
 			name = "Targets Support Files";
-			sourceTree = "<group>";
-		};
-		AC5C53D2CB851FA5E900705F8ED402AF /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				2B94958A7C261F996F40737A77C13414 /* LICENSE */,
-				F24CDC9D92DB16980258A523C8D2D0F5 /* MHSAnalytics.podspec */,
-				FC8171BF52089C066EB845E50C365D38 /* README.md */,
-			);
-			name = Pod;
 			sourceTree = "<group>";
 		};
 		BC93AADA91348A8EAB15FE865AD79170 /* Pods-MHSAnalytics_Example */ = {
@@ -237,81 +222,91 @@
 			path = "Target Support Files/Pods-MHSAnalytics_Example";
 			sourceTree = "<group>";
 		};
-		BD17681761B3B2FDFE0980443DB30FB6 /* Support Files */ = {
+		C249A38A19EAAAB83967EF85DFB759E4 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				C563D3C311C81D27E8A3D8111C24F89E /* MHSAnalytics.modulemap */,
-				447B94B8CF1D7E6F7A0C311A3DF5A8EA /* MHSAnalytics-dummy.m */,
-				1888654536D66F8E295696F449A8C725 /* MHSAnalytics-Info.plist */,
-				0B0250A0C971C6400CCADB7165F513F9 /* MHSAnalytics-prefix.pch */,
-				6FED40CCEF4D4221A82AE734F9B22CA9 /* MHSAnalytics-umbrella.h */,
-				248C2ED7F505F89A0142A25AF51C3627 /* MHSAnalytics.debug.xcconfig */,
-				3625573E8DC92EC97F51D6460A90CD53 /* MHSAnalytics.release.xcconfig */,
+				1EDC919DD993D27A79DA48DAF8B67CFA /* MHSAnalytics.modulemap */,
+				87824592D2C664C37B9836088342A315 /* MHSAnalytics-dummy.m */,
+				669BAB79FDA2FE02E5B226CE8721EAA0 /* MHSAnalytics-Info.plist */,
+				7B0AB441AC5CABC099DA65B14BFD3FBD /* MHSAnalytics-prefix.pch */,
+				068CFD95547BBA13EDFF9E1E5968AABC /* MHSAnalytics-umbrella.h */,
+				4847CD7FAC511E59C9309B200FB212D9 /* MHSAnalytics.debug.xcconfig */,
+				E3380141C011A3329F2CF4AF2BB90418 /* MHSAnalytics.release.xcconfig */,
 			);
 			name = "Support Files";
 			path = "Example/Pods/Target Support Files/MHSAnalytics";
-			sourceTree = "<group>";
-		};
-		CB9B7A5A6CF0AF906E5CAE7A220E6AE5 /* Development Pods */ = {
-			isa = PBXGroup;
-			children = (
-				25C847D54A10D85643C37C68740E51E6 /* MHSAnalytics */,
-			);
-			name = "Development Pods";
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				CB9B7A5A6CF0AF906E5CAE7A220E6AE5 /* Development Pods */,
+				7EE378FEF89A948C8A2BA2C6BEB73204 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
 				36A3E6BFA1F5A08D21EDB3767334D5DC /* Products */,
 				82E222C09EE8589E915C3FB725606FF9 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
+		D1D159175C9253A37D5A700E18E97FB7 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				9FA823D709A84D9F1300E0282BC12329 /* LICENSE */,
+				B73812F3C703EA67E4EE63344F0FEDC6 /* MHSAnalytics.podspec */,
+				55018EA897E47C73AF8BDB81DAD1B04F /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
 		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				578452D2E740E91742655AC8F1636D1F /* iOS */,
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		133A9C3EF6101E9645605F852C767063 /* Headers */ = {
+		19BB58D7717C21034CF1F8EC4A2CFE82 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				21889F5BF998BE40F5B9BA3E69413406 /* Pods-MHSAnalytics_Example-umbrella.h in Headers */,
+				FAE38A4439635250D4862F40793DC08C /* MHSAnalytics.h in Headers */,
+				E769E8D2F94A30279A14442E17E460BE /* MHSAnalytics-umbrella.h in Headers */,
+				9F69F3F22DF5313D68F2E85F36110A54 /* MHSAnalyticsConfig.h in Headers */,
+				DAD32A64AA5BA5F34EF79A8157D33418 /* MHSAnalyticsDatabase.h in Headers */,
+				D7EB81D8162CC5C7265477A78CC876C9 /* MHSAnalyticsDataContainer.h in Headers */,
+				A8295CB9769E8563071FD93343324AF4 /* MHSAnalyticsNetwork.h in Headers */,
+				F49AEC631C8D3FF95D4025E2746D88CD /* MHSURLRequestSerialization.h in Headers */,
+				0B1B878963527C71F8B2B3107A28E5DD /* NSDate+MHSExtension.h in Headers */,
+				C04A15A4F31470327347D7F2FF73DD1A /* NSObject+MHSJson.h in Headers */,
+				7BFF2B40AC635C1772D4102FFC1386A3 /* NSString+MHSDeviceInfo.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9EC09A533634295367FD7F3CA457620E /* Headers */ = {
+		81A8012D10DB568DFADACB276F57A3F7 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				837AA561CCC884E49692AD0F46A8C795 /* Pods-MHSAnalytics_Tests-umbrella.h in Headers */,
+				0D95501D67DB76C79E690ABF89C2E20B /* Pods-MHSAnalytics_Tests-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E7215C263E46426BDAB74C77F5847929 /* Headers */ = {
+		CF9F2500637C9C9F330CCBDCD7423DB3 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A0186D7DD6D19DF597DF93BB5C16E8BA /* MHSAnalytics.h in Headers */,
-				663E4241D9ACFBB590430EF502B6C8BD /* MHSAnalytics-umbrella.h in Headers */,
-				A8CE428299BD6045AEB199CA3F419639 /* MHSAnalyticsConfig.h in Headers */,
-				E2FF791961772C5ABD936CA823B95135 /* MHSAnalyticsDatabase.h in Headers */,
-				36305BB9713885909FB4AB0CAA356B7F /* MHSAnalyticsDataContainer.h in Headers */,
-				AAC87B2A287FE84F00D61805 /* NSString+MHSDeviceInfo.h in Headers */,
-				3B1490F09DD3E036F3DD22C36F3E07C6 /* MHSAnalyticsNetwork.h in Headers */,
-				ED5EA477853D5D5E0CC33B69EBAC071C /* MHSURLRequestSerialization.h in Headers */,
-				FA98EE46A01FBD1AED0F5B334FC153D6 /* NSDate+MHSExtension.h in Headers */,
-				B79D867EF6301BE4688851A3B4BC1A9F /* NSObject+MHSJson.h in Headers */,
+				A0AB6FB6F90FB9B978F8F92A11B7C890 /* Pods-MHSAnalytics_Example-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -320,17 +315,17 @@
 /* Begin PBXNativeTarget section */
 		633BB9BF273C7369F0AB17634CC591F0 /* Pods-MHSAnalytics_Example */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = BF12815CDB9B9C32DBC2BEFD49984E3F /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Example" */;
+			buildConfigurationList = C40F997A4BB71E6CD672AC3ED6DC7B44 /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Example" */;
 			buildPhases = (
-				133A9C3EF6101E9645605F852C767063 /* Headers */,
-				F540BC5A77A487022F1C1101BDE88838 /* Sources */,
-				A3DD369F46B605EC938EBE6449AD14B8 /* Frameworks */,
-				84A0C96C7236AADCB4EFE979AA853228 /* Resources */,
+				CF9F2500637C9C9F330CCBDCD7423DB3 /* Headers */,
+				8F556CA28321579CBEB229B8D0C20FFF /* Sources */,
+				5C7FA6265CEDED55BFC28D9A0C166241 /* Frameworks */,
+				34C3AD39A4DC6A84F33464D3D6DEA0A3 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				72FF3EDD89B919C341BA0F578BE7CCCD /* PBXTargetDependency */,
+				8837FD7F52A0EF198DBD6D5DCE21303D /* PBXTargetDependency */,
 			);
 			name = "Pods-MHSAnalytics_Example";
 			productName = Pods_MHSAnalytics_Example;
@@ -339,17 +334,17 @@
 		};
 		B8B3C65B76C86D3009C946DECC564B59 /* Pods-MHSAnalytics_Tests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 77B970BB33F5747596010A82156E9AEA /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Tests" */;
+			buildConfigurationList = 94DE09A22187B5607B651B030589B846 /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Tests" */;
 			buildPhases = (
-				9EC09A533634295367FD7F3CA457620E /* Headers */,
-				502CDE4D353D424AEC27BBEC8AD165F3 /* Sources */,
-				18B17E348C2190EB7C84F1F68E0E987C /* Frameworks */,
-				33C329B94AE042A03D9CF9B7E9D935AC /* Resources */,
+				81A8012D10DB568DFADACB276F57A3F7 /* Headers */,
+				625BE071470476B6A56D7A1B312323E9 /* Sources */,
+				179117D09BB8064A6242144EC131D287 /* Frameworks */,
+				F3E318B018701667A72C14D220115960 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				8B0ECE4A964A37ABD6181F82C98A07B0 /* PBXTargetDependency */,
+				D12D29468B6C736FBCA11E0B8506FB2D /* PBXTargetDependency */,
 			);
 			name = "Pods-MHSAnalytics_Tests";
 			productName = Pods_MHSAnalytics_Tests;
@@ -358,12 +353,12 @@
 		};
 		E223103B753EC5049D9867C83A3EC7C1 /* MHSAnalytics */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1B838E06CA499D315CD02BF5BC5FC8E /* Build configuration list for PBXNativeTarget "MHSAnalytics" */;
+			buildConfigurationList = EFCDDD5ECE47F935E2AF164A5916FD2F /* Build configuration list for PBXNativeTarget "MHSAnalytics" */;
 			buildPhases = (
-				E7215C263E46426BDAB74C77F5847929 /* Headers */,
-				3BBAD35916E1E3D76CB3955B27CC1774 /* Sources */,
-				6A3BACC4F4367BB79AC95DA995E52F23 /* Frameworks */,
-				2C57D49D5BDBFC77C1A1EED16E2D1375 /* Resources */,
+				19BB58D7717C21034CF1F8EC4A2CFE82 /* Headers */,
+				20FFA5A6580C766277CA8E39B5080AE1 /* Sources */,
+				FE98D714C607CCDAB8632F966D6E5FEE /* Frameworks */,
+				0783B6C4CFE8165CCF3DCBFC55DEC604 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -380,8 +375,8 @@
 		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1300;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
 			compatibilityVersion = "Xcode 3.2";
@@ -392,6 +387,8 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = 36A3E6BFA1F5A08D21EDB3767334D5DC /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -404,89 +401,86 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2C57D49D5BDBFC77C1A1EED16E2D1375 /* Resources */ = {
+		0783B6C4CFE8165CCF3DCBFC55DEC604 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA4411372B918744008CB36A /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		33C329B94AE042A03D9CF9B7E9D935AC /* Resources */ = {
+		34C3AD39A4DC6A84F33464D3D6DEA0A3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA4411392B918744008CB36A /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		84A0C96C7236AADCB4EFE979AA853228 /* Resources */ = {
+		F3E318B018701667A72C14D220115960 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA4411382B918744008CB36A /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		3BBAD35916E1E3D76CB3955B27CC1774 /* Sources */ = {
+		20FFA5A6580C766277CA8E39B5080AE1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AAC87B2B287FE84F00D61805 /* NSString+MHSDeviceInfo.m in Sources */,
-				9B7E9CDAB7FBA0FD0B583474BBCF6659 /* MHSAnalytics.m in Sources */,
-				BE58C88A31EFFC3B18BDD9C503ABAC28 /* MHSAnalytics-dummy.m in Sources */,
-				526A1049A5B43CCB0846B130871CD7A6 /* MHSAnalyticsConfig.m in Sources */,
-				885FCBED6DE266985A38DB4DD27CD84A /* MHSAnalyticsDatabase.m in Sources */,
-				75126B61EB8389BFB331C1E62EB51DC8 /* MHSAnalyticsDataContainer.m in Sources */,
-				C6276D050E7F4CE8D99D5589C5060863 /* MHSAnalyticsNetwork.m in Sources */,
-				0A6CD68656793E6E8E5432E8A0EBE9D7 /* MHSURLRequestSerialization.m in Sources */,
-				60E277B8B3D30A0CF0B9B6BD507898D4 /* NSDate+MHSExtension.m in Sources */,
-				86ED16117E3A99A148C36131DD9CE62C /* NSObject+MHSJson.m in Sources */,
+				13276F35E63B47570A39C1922EC7513F /* MHSAnalytics.m in Sources */,
+				19A9597AED8404BC31E8AFBACCEA6DA4 /* MHSAnalytics-dummy.m in Sources */,
+				2093852345ABCFB979F0EB2E89D89A06 /* MHSAnalyticsConfig.m in Sources */,
+				45F93462F8D5176C98B05A011D3EE57C /* MHSAnalyticsDatabase.m in Sources */,
+				E8DADF4D8712CDC7EFE7254B7DDE7799 /* MHSAnalyticsDataContainer.m in Sources */,
+				604F7289E3AD0B067A5DF4DAB56C4750 /* MHSAnalyticsNetwork.m in Sources */,
+				49441F9A71CFD7C76F4BCB9FF4F97F85 /* MHSURLRequestSerialization.m in Sources */,
+				0743003D29A01CF44AE9C8276502E2A3 /* NSDate+MHSExtension.m in Sources */,
+				1D97B649C233D0D9745D4E6326564A87 /* NSObject+MHSJson.m in Sources */,
+				F051A8206CF4E2326428C96CC9E540BF /* NSString+MHSDeviceInfo.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		502CDE4D353D424AEC27BBEC8AD165F3 /* Sources */ = {
+		625BE071470476B6A56D7A1B312323E9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E59CF996A5FF6914CF92B38CFD75108A /* Pods-MHSAnalytics_Tests-dummy.m in Sources */,
+				FD5D883C7882110E75FE610F6640BB2A /* Pods-MHSAnalytics_Tests-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F540BC5A77A487022F1C1101BDE88838 /* Sources */ = {
+		8F556CA28321579CBEB229B8D0C20FFF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				69571E80617404FADCCCB6E2396D96DA /* Pods-MHSAnalytics_Example-dummy.m in Sources */,
+				7E7F4D7E9F241D9F00A6208D375F613C /* Pods-MHSAnalytics_Example-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		72FF3EDD89B919C341BA0F578BE7CCCD /* PBXTargetDependency */ = {
+		8837FD7F52A0EF198DBD6D5DCE21303D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = MHSAnalytics;
 			target = E223103B753EC5049D9867C83A3EC7C1 /* MHSAnalytics */;
-			targetProxy = 2EBF80461DC98178986E4F68077ACA0E /* PBXContainerItemProxy */;
+			targetProxy = C7A8552C11A87F32EF02CF923AAE4C5F /* PBXContainerItemProxy */;
 		};
-		8B0ECE4A964A37ABD6181F82C98A07B0 /* PBXTargetDependency */ = {
+		D12D29468B6C736FBCA11E0B8506FB2D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Pods-MHSAnalytics_Example";
 			target = 633BB9BF273C7369F0AB17634CC591F0 /* Pods-MHSAnalytics_Example */;
-			targetProxy = 7E000D3AE495D45F10BFA44B107FDC35 /* PBXContainerItemProxy */;
+			targetProxy = BDD1F36496DC17EE5ABB67AC04BEAD7E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		0E0C35DF50218239730B0F382581B7C3 /* Release */ = {
+		0DB249D9FA0C37EFB097F983BCC64950 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 164281027C7BE78CE0191557E48CF177 /* Pods-MHSAnalytics_Tests.release.xcconfig */;
+			baseConfigurationReference = 4847CD7FAC511E59C9309B200FB212D9 /* MHSAnalytics.debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -496,43 +490,13 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		10EBE6C1D83AA124E517DD502ACE7721 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3625573E8DC92EC97F51D6460A90CD53 /* MHSAnalytics.release.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_PREFIX_HEADER = "Target Support Files/MHSAnalytics/MHSAnalytics-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/MHSAnalytics/MHSAnalytics-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MODULEMAP_FILE = "Target Support Files/MHSAnalytics/MHSAnalytics.modulemap";
 				PRODUCT_MODULE_NAME = MHSAnalytics;
@@ -540,52 +504,20 @@
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
 				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		72D140F9D90D5DD7C239E04ECE00E7BD /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 27F5A0051B6A4CBFA982E2316D2101E4 /* Pods-MHSAnalytics_Tests.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
 		};
-		7979F520DA5C5E93B2A21F1E9C4E69E4 /* Debug */ = {
+		4805AEA1ED369429F8A38FBE3B01B381 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = E810C6BA3AA1ECFD543E07F3B1F0067C /* Pods-MHSAnalytics_Example.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -595,9 +527,11 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-MHSAnalytics_Example/Pods-MHSAnalytics_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-MHSAnalytics_Example/Pods-MHSAnalytics_Example.modulemap";
@@ -614,71 +548,12 @@
 			};
 			name = Debug;
 		};
-		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+		501C3F6F1D6E88044A4D0C84DACA922A /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 27F5A0051B6A4CBFA982E2316D2101E4 /* Pods-MHSAnalytics_Tests.debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"POD_CONFIGURATION_RELEASE=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
-				SWIFT_VERSION = 5.0;
-				SYMROOT = "${SRCROOT}/../build";
-			};
-			name = Release;
-		};
-		84736955011973249905FE912EC1BC13 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 248C2ED7F505F89A0142A25AF51C3627 /* MHSAnalytics.debug.xcconfig */;
-			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -688,29 +563,33 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GCC_PREFIX_HEADER = "Target Support Files/MHSAnalytics/MHSAnalytics-prefix.pch";
-				INFOPLIST_FILE = "Target Support Files/MHSAnalytics/MHSAnalytics-Info.plist";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/MHSAnalytics/MHSAnalytics.modulemap";
-				PRODUCT_MODULE_NAME = MHSAnalytics;
-				PRODUCT_NAME = MHSAnalytics;
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
 		};
-		B6E0A9CDA5416A0148E3C163C3DECD4C /* Release */ = {
+		51C96D9E590A2A4FE3E9D4484D5EF444 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 8B0D93905E1D7D053BE959690F6DC2CA /* Pods-MHSAnalytics_Example.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -720,9 +599,11 @@
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-MHSAnalytics_Example/Pods-MHSAnalytics_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-MHSAnalytics_Example/Pods-MHSAnalytics_Example.modulemap";
@@ -740,7 +621,7 @@
 			};
 			name = Release;
 		};
-		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -793,7 +674,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -806,41 +687,177 @@
 			};
 			name = Debug;
 		};
+		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		CEA280680D0D33B9826D305D0D4B9F5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E3380141C011A3329F2CF4AF2BB90418 /* MHSAnalytics.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/MHSAnalytics/MHSAnalytics-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/MHSAnalytics/MHSAnalytics-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/MHSAnalytics/MHSAnalytics.modulemap";
+				PRODUCT_MODULE_NAME = MHSAnalytics;
+				PRODUCT_NAME = MHSAnalytics;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F636BC410DD348B18F9955AB04FB2CEF /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 164281027C7BE78CE0191557E48CF177 /* Pods-MHSAnalytics_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MHSAnalytics_Tests/Pods-MHSAnalytics_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
-				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
+				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		77B970BB33F5747596010A82156E9AEA /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Tests" */ = {
+		94DE09A22187B5607B651B030589B846 /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				72D140F9D90D5DD7C239E04ECE00E7BD /* Debug */,
-				0E0C35DF50218239730B0F382581B7C3 /* Release */,
+				501C3F6F1D6E88044A4D0C84DACA922A /* Debug */,
+				F636BC410DD348B18F9955AB04FB2CEF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A1B838E06CA499D315CD02BF5BC5FC8E /* Build configuration list for PBXNativeTarget "MHSAnalytics" */ = {
+		C40F997A4BB71E6CD672AC3ED6DC7B44 /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Example" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				84736955011973249905FE912EC1BC13 /* Debug */,
-				10EBE6C1D83AA124E517DD502ACE7721 /* Release */,
+				4805AEA1ED369429F8A38FBE3B01B381 /* Debug */,
+				51C96D9E590A2A4FE3E9D4484D5EF444 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		BF12815CDB9B9C32DBC2BEFD49984E3F /* Build configuration list for PBXNativeTarget "Pods-MHSAnalytics_Example" */ = {
+		EFCDDD5ECE47F935E2AF164A5916FD2F /* Build configuration list for PBXNativeTarget "MHSAnalytics" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7979F520DA5C5E93B2A21F1E9C4E69E4 /* Debug */,
-				B6E0A9CDA5416A0148E3C163C3DECD4C /* Release */,
+				0DB249D9FA0C37EFB097F983BCC64950 /* Debug */,
+				CEA280680D0D33B9826D305D0D4B9F5C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
