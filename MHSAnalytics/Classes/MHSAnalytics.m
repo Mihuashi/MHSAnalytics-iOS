@@ -214,8 +214,10 @@ static MHSAnalytics *sharedInstance = nil;
     _flushBulkSize = flushBulkSize;
     if (_flushInterval != flushInterval) {
         _flushInterval = flushInterval;
-        [self stopFlushTimer];
-        [self startFlushTimer];
+        dispatch_async(dispatch_get_main_queue(), ^{//确保在主线程操作timer,
+            [self stopFlushTimer];
+            [self startFlushTimer];
+        });
     }
 }
 #pragma mark - 通知

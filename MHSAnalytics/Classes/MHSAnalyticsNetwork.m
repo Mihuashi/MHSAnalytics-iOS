@@ -14,12 +14,16 @@ typedef void(^SAURLSessionTaskCompletionHandler)(NSData * _Nullable data, NSURLR
 @interface MHSAnalyticsNetwork()<NSURLSessionDelegate>
 @property (nonatomic, strong) NSURLSession *session;
 @property (nonatomic, copy) NSString *topic;
+@property (nonatomic, copy) NSString *userAgent;
 @end
 
 @implementation MHSAnalyticsNetwork
 - (instancetype)initWithServerURL:(NSURL *)serverURL topic:(nonnull NSString *)topic{
     self = [super init];
     if (self) {
+        dispatch_async(dispatch_get_main_queue(), ^{
+            self.userAgent = [self configUserAgent];
+        });
         _serverURL = serverURL;
         _topic = topic;
        // 创建默认的 session 配置对象
@@ -55,14 +59,14 @@ typedef void(^SAURLSessionTaskCompletionHandler)(NSData * _Nullable data, NSURLR
     NSMutableURLRequest *request = [NSMutableURLRequest requestWithURL:self.serverURL];
     // 设置请求的 body
     [request setValue:@"application/x-www-form-urlencoded" forHTTPHeaderField:@"Content-Type"];
-    [request setValue:[self userAgent] forHTTPHeaderField:@"User-Agent"];
+    [request setValue:self.userAgent forHTTPHeaderField:@"User-Agent"];
     [request setHTTPBody:[json dataUsingEncoding:NSUTF8StringEncoding]];
     // 请求方法
     request.HTTPMethod = @"POST";
     return request;
 }
 
-- (NSString *)userAgent
+- (NSString *)configUserAgent
 {
     NSString *userAgent = nil;
 #if TARGET_OS_IOS
