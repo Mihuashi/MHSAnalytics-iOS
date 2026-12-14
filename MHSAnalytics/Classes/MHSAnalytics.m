@@ -358,22 +358,22 @@ static MHSAnalytics *sharedInstance = nil;
 @implementation MHSAnalytics (Exposure)
 
 //展示
-- (void)exposureShowWithEvent:(NSString *)eventType eventId:(NSString *)eventId
+- (void)exposureShowWithEvent:(NSString *)eventType eventId:(NSString *)eventId requestId:(nullable NSString *)requestId
 {
-    NSString *exposeKey = [self exposureKeyWithEvent:eventType eventId:eventId];
+    NSString *exposeKey = [self exposureKeyWithEvent:eventType eventId:eventId requestId:requestId];
     self.exposureTimer[exposeKey] = @([MHSAnalytics systemUpTime]);
 }
 
-- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context
+- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context requestId:(nullable NSString *)requestId
 {
-    [self exposureHideWithEvent:eventType eventId:eventId content:content context:context ignoreDuration:NO];
+    [self exposureHideWithEvent:eventType eventId:eventId content:content context:context ignoreDuration:NO requestId:requestId];
 }
 
-- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context ignoreDuration:(BOOL)ignoreDuration
+- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context ignoreDuration:(BOOL)ignoreDuration requestId:(nullable NSString *)requestId
 {
-    NSString *exposeKey = [self exposureKeyWithEvent:eventType eventId:eventId];
+    NSString *exposeKey = [self exposureKeyWithEvent:eventType eventId:eventId requestId:requestId];
     
-    BOOL isExpose = [self isExposureWithEvent:eventType eventId:eventId];
+    BOOL isExpose = [self isExposureWithEvent:eventType eventId:eventId requestId:requestId];
     
     if (isExpose) return;//如果APP运行期间已经曝光过了则不再曝光
     double beginTime = [self.exposureTimer[exposeKey] doubleValue];
@@ -385,15 +385,18 @@ static MHSAnalytics *sharedInstance = nil;
 }
 
 
-- (BOOL)isExposureWithEvent:(NSString *)eventType eventId:(nonnull NSString *)eventId
+- (BOOL)isExposureWithEvent:(NSString *)eventType eventId:(nonnull NSString *)eventId requestId:(nullable NSString *)requestId
 {
-    NSString *exposeKey = [self exposureKeyWithEvent:eventType eventId:eventId];
+    NSString *exposeKey = [self exposureKeyWithEvent:eventType eventId:eventId requestId:requestId];
     if (!self.exposureEvents[exposeKey]) return NO;
     return [self.exposureEvents[exposeKey] boolValue];
 }
 
-- (NSString *)exposureKeyWithEvent:(NSString *)eventType eventId:(NSString *)eventId
+- (NSString *)exposureKeyWithEvent:(NSString *)eventType eventId:(NSString *)eventId requestId:(NSString *)requestId
 {
+    if (requestId) {
+        return [NSString stringWithFormat:@"%@_%@_%@",eventType,eventId,requestId];
+    }
     return [NSString stringWithFormat:@"%@_%@",eventType,eventId];
 }
 @end

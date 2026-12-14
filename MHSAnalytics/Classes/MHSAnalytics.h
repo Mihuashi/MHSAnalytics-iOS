@@ -76,14 +76,14 @@ NS_ASSUME_NONNULL_BEGIN
 #pragma mark - 曝光
 @interface MHSAnalytics (Exposure)
 //展示
-- (void)exposureShowWithEvent:(NSString *)eventType eventId:(NSString *)eventId;
+- (void)exposureShowWithEvent:(NSString *)eventType eventId:(NSString *)eventId requestId:(nullable NSString *)requestId;
 
-- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context;
+- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context requestId:(nullable NSString *)requestId;
 //是否忽视1s的限制，只判断是否曝光过
-- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context ignoreDuration:(BOOL)ignoreDuration;
+- (void)exposureHideWithEvent:(NSString *)eventType eventId:(NSString *)eventId content:(nullable NSDictionary<NSString *,id> *)content context:(nullable NSDictionary<NSString *,id> *)context ignoreDuration:(BOOL)ignoreDuration  requestId:(nullable NSString *)requestId;
 
 //检查是否已经曝光 如果没有则立即曝光,返回是否已经曝光
-- (BOOL)isExposureWithEvent:(NSString *)eventType eventId:(NSString *)eventId;
+- (BOOL)isExposureWithEvent:(NSString *)eventType eventId:(NSString *)eventId requestId:(nullable NSString *)requestId;
 @end
 
 NS_ASSUME_NONNULL_END
