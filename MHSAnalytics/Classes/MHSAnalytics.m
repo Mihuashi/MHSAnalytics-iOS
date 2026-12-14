@@ -162,7 +162,7 @@ static MHSAnalytics *sharedInstance = nil;
         return;
     }
     // 当删除数据失败时，直接返回退出递归调用，防止死循环
-    if (![self.database deleteEventsForCount:count]) {
+    if (![self.database deleteEventsForCount:events.count]) {
         return;
     }
 
